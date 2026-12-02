@@ -40,7 +40,7 @@ Each perspective shapes:
 ## Getting Started
 
 ### Prerequisites
-- Node.js 18+
+- Node.js 24 (see `.nvmrc`)
 - An Anthropic API key
 
 ### Installation
